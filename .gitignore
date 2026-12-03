@@ -1,0 +1,18 @@
+# Secrets (never commit)
+.env
+
+# Python
+venv/
+.venv/
+env/
+jarvis-env/
+__pycache__/
+*.pyc
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Knowledge base: uncomment if your PDF contains personal details
+data/*.pdf
